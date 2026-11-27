@@ -1,0 +1,375 @@
+*
+{
+    box-sizing: border-box;
+}
+body
+{
+    margin: 0;
+}
+/* navBar */
+
+.utenslis
+{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #FE4921;
+    color: white;
+    font-size: 20px;
+}
+.dinner 
+{
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #101828;
+    margin: 0;
+}
+.meal 
+{
+    font-size: 14px;
+    line-height: 20px;
+    color: #6a7282;
+    margin: 0;
+}
+.image-profile
+{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #FE4921;
+}
+nav button 
+{
+    border: none;
+    background: transparent;
+}
+ nav .list .liste
+ {
+    font-size: 20px;
+    color: #4A5565;
+    transition: all 0.2s ease;
+ }
+ nav .list .liste:hover
+ {
+    color: #F54900;
+ }
+ nav .p 
+ {
+    display: none;
+ }
+
+/* section */
+
+html, body 
+{
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+.food
+{
+    background-color: #FFFAEB;
+    min-height: 100vh;
+}
+
+.food-img
+{
+    width: 100%;
+    overflow: hidden;
+    aspect-ratio: 5/8;
+    position: relative;
+}
+
+.food-img img {
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+}
+
+.rating 
+{
+    padding: 7px 14px;
+    border-radius: 20px;
+    position: absolute;
+    top: 20px;
+    left: 15px;
+}
+
+.rating .numbber1 
+{
+    color: #101828;
+    font-weight: 600;
+}
+
+.rating .reviews {
+    font-size: 14px;
+    line-height: 20px;
+    color: #6a7282;
+}
+
+.prep {
+    font-size: 13px;
+    color: #6a7282;
+    line-height: 20px;
+}
+
+.minutes .time 
+{
+    font-size: 22px;
+}
+
+.people {
+    line-height: 24px;
+    font-weight: 700;
+    color: #101828;
+    font-size: 15px;
+}
+
+.text-orange 
+{
+    color: orange;
+}
+
+
+.minutes 
+{
+    width: 90%;
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.easy
+{
+    background-color: #DBFCE7;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 600;
+    color: #008236;
+    padding: 4px 8px;
+    border-radius: 12px;
+}
+
+.italian {
+    color: #1447e6;
+    background-color: #DBEAFE;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 12px;
+    margin-left: 5px;
+}
+
+.spagheti {
+    color: #101828;
+    line-height: 1.2;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.classic 
+{
+    font-size: 18px;
+    line-height: 28px;
+    color: #4a5565;
+}
+
+.btn button 
+{
+    border: none;
+    color: #F54900;
+    background-color: #FFDBD2;
+    padding: 10px;
+    border-radius: 10px;
+    margin-left: 4px;
+    transition: all 0.2s ease;
+}
+
+.btn button:hover 
+{
+    background-color: #FFD6A7;
+}
+
+.food .nav-pills
+{
+    border-bottom: 1px solid #ccc;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .nav-link {
+    color: #6a7282;
+    background-color: transparent;
+    font-weight: 600;
+    line-height: 24px;
+}
+
+.nav-pills .nav-link.active
+ {
+    border-bottom: 2px solid #F54900;
+    color: #F54900;
+    border-radius: 0px;
+}
+
+.one 
+{
+    width: 25px;
+    height: 25px;
+    background-color: #FE4921;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    color: white;
+    flex-shrink: 0; 
+}
+
+.pasta 
+{
+    line-height: 24px;
+    color: #364153;
+}
+
+.bg-pink {
+    background-color: #FFEDD4;
+}
+
+.btnss 
+{
+    border-top: 1px solid #ccc;
+    padding: 20px 0;
+}
+
+.try 
+{
+    padding: 11px 18px;
+    background-image: linear-gradient(90deg, orange, red);
+    border: none;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.try:hover 
+{
+    transform: scale(1.05);
+}
+
+.bring
+    {
+    width: 45px;
+    height: 45px;
+    background-color: #F54900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    line-height: 28px;
+    color: white;
+    font-weight: 700;
+    border-radius: 14px;
+    flex-shrink: 0;
+}
+
+.a 
+{
+    line-height: 24px;
+    color: #364153;
+    margin: 0;
+}
+
+.tt::-webkit-scrollbar
+    {
+    width: 6px;
+}
+
+.tt::-webkit-scrollbar-track 
+{
+    background-color: white;
+    border-radius: 10px;
+}
+
+.tt::-webkit-scrollbar-thumb
+ {
+    background-color: #FFDBD2;
+    border-radius: 10px;
+}
+
+.tt::-webkit-scrollbar-thumb:hover
+{
+    background-color: #B46653;
+}
+
+.fire 
+{
+    width: 40px;
+    height: 40px;
+    background-color: #FFEDD4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: #F54900;
+    flex-shrink: 0;
+}
+
+.calories 
+{
+    font-weight: 500;
+    line-height: 24px;
+    color: #364153;
+}
+
+.kcal
+{
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 700;
+}
+
+.f 
+{
+    background-color: #F9FAFB;
+    padding: 12px;
+    border-radius: 14px;
+}
+
+.text-purple 
+{
+    color: #E60076;
+}
+
+.use 
+{
+    line-height: 24px;
+    margin: 0;
+}
+
+.text-orangee 
+{
+    color: #DD6F00;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.d
+{
+    background-color: #FFEDD4;
+    padding: 14px;
+    border-radius: 12px;
+    border-left: 3px solid #FFB900;
+}
+
+.container 
+{
+    border: 1px solid #FFDBD2;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+

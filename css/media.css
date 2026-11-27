@@ -1,0 +1,68 @@
+/* navBar */
+@media(max-width:992px)
+{
+    nav .list 
+    {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 18px !important;
+        margin-top: 20px;
+    }
+    nav .list button 
+    {
+        display: inline-block;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    nav .p 
+    {
+        display: inline-block;
+        line-height: 24px;
+        transition: all 0.2s ease;
+    }
+    nav .p:hover
+
+    {
+        color: #F54900;
+    }
+
+}
+/* section  */
+
+@media (max-width: 1199px) {
+  .food-img {
+    aspect-ratio: auto;
+    height: 380px;
+  }
+  .food-img img {
+    border-radius: 20px 20px 0 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .food-img {
+    height: 320px;
+  }
+  .spagheti {
+    font-size: 26px;
+  }
+  .classic {
+    font-size: 15px;
+    line-height: 22px;
+  }
+  .nav-pills .nav-link {
+    font-size: 13px;
+    padding: 6px 8px;
+  }
+  .prep {
+    font-size: 11px;
+  }
+  .people {
+    font-size: 13px;
+  }
+  .minutes .time {
+    font-size: 18px;
+  }
+}
+ 
